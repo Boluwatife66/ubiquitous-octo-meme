@@ -1,0 +1,39 @@
+# TelePulse Community Analytics — Render Free Blueprint Specification
+# Database-Free MVP: No PostgreSQL, Supabase, Firebase, MongoDB, SQLite, or paid persistent disks.
+#
+# IMPORTANT STORAGE NOTICE FOR RENDER FREE TIER:
+# Render Free uses temporary/ephemeral local storage. Local JSON extraction history in `data/`
+# (`data/extractions.json` and `data/settings.json`) may disappear after restarts, spin-downs,
+# or redeployments. Always export CSV, TXT, or Usernames-Only TXT files if you want permanent copies.
+#
+# Note: Edit your hardcoded extraction password on line 17 of server.ts before pushing to GitHub.
+
+services:
+  - type: web
+    name: telepulse-community-analytics
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: "production"
+      - key: ENABLE_TELEGRAM_BOT
+        value: "false"
+      - key: MAX_MESSAGE_SCAN_LIMIT
+        value: "3000"
+      - key: EXTRACTION_SUBPROCESS_TIMEOUT_MS
+        value: "300000"
+      - key: OWNER_TELEGRAM_USERNAME
+        value: "Bman_Dev"
+      - key: OWNER_TELEGRAM_ID
+        sync: false
+      - key: TELEGRAM_API_ID
+        sync: false
+      - key: TELEGRAM_API_HASH
+        sync: false
+      - key: TELEGRAM_STRING_SESSION
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false

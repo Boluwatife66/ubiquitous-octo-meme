@@ -1,0 +1,6 @@
+{
+  "name": "TelePulse Community Analytics",
+  "description": "Authorized Telegram public community analytics, MTProto feasibility verifier, and member message-activity extraction platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
