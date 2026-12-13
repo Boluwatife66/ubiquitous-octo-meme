@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "storage_engine": "LOCAL_JSON_NO_DATABASE",
+  "updated_at": "2026-11-03T00:00:00Z",
+  "next_job_id": 1,
+  "jobs": []
+}

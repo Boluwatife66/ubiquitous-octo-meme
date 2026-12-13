@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "storage_engine": "LOCAL_JSON_NO_DATABASE",
+  "updated_at": "2026-11-03T00:00:00Z",
+  "owner_username": "@Bman_Dev",
+  "max_message_scan_limit": 3000,
+  "authorized_users": []
+}
